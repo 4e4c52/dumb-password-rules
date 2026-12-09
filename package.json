@@ -26,7 +26,7 @@
     "alpinejs": "^3.11.1",
     "autoprefixer": "^10.4.13",
     "concurrently": "^7.6.0",
-    "esbuild": "^0.17.7",
+    "esbuild": "^0.28.1",
     "html-minifier": "^4.0.0",
     "js-yaml": "^4.1.1",
     "markdown-it": "^13.0.1",
